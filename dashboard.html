@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TaskMaster Co</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+ <div class="tm-logo">
+  <svg class="tm-icon" width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M3 2H11V5H6V12H3V2Z" fill="#000000"/>
+  </svg>
+  <span class="tm-text">TaskMaster Co</span>
+</div>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="feature.html">Features</a>
+    <a href="solution.html">Solutions</a>
+    <a href="resource.html">Resources</a>
+    <a href="price.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+<div class="nav-actions nav-tools">
+
+  <!-- Search -->
+  <div class="nav-search">
+    <i class="fa fa-search"></i>
+    <input type="text" placeholder="Search">
+  </div>
+
+  <!-- Notification -->
+  <button class="nav-icon">
+    <i class="fa-regular fa-bell"></i>
+  </button>
+
+  <!-- Profile -->
+  <img src="images/Depth 7, Frame 0.jpg" alt="Profile" class="nav-avatar">
+
+</div>
+
+</header>
+
+
+<div class="dash-layout">
+
+  <!-- Sidebar -->
+  <aside class="dash-sidebar">
+    <div class="dash-brand">
+      <div class="dash-avatar">P</div>
+      <span>ProjectFlow</span>
+    </div>
+
+    <nav class="dash-menu">
+      <a class="dash-link active" href="dashboard.html"><i class="fa fa-home"></i> Dashboard</a>
+      <a class="dash-link"  href="project.html"><i class="fa fa-folder"></i> Projects</a>
+      <a class="dash-link" href="task.html"><i class="fa fa-list-check"></i> Tasks</a>
+      <a class="dash-link" href="team.html"><i class="fa fa-users"></i> Team</a>
+      <a class="dash-link" href="report.html"><i class="fa fa-chart-line"></i> Reports</a>
+      <a class="dash-link" href="setting.html"><i class="fa fa-gear"></i> Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="dash-main">
+
+    <!-- Top Bar -->
+    <div class="dash-header">
+      <div>
+        <h2>Dashboard</h2>
+        <p>Welcome back, Sarah</p>
+      </div>
+    </div>
+
+    <!-- Overview -->
+    <section class="dash-overview">
+      <div class="dash-card">
+        <p>Active Projects</p>
+        <h3>4</h3>
+      </div>
+      <div class="dash-card">
+        <p>Tasks Completed</p>
+        <h3>28</h3>
+      </div>
+      <div class="dash-card">
+        <p>Upcoming Deadlines</p>
+        <h3>3</h3>
+      </div>
+    </section>
+
+    <!-- Task Status -->
+    <section class="dash-section">
+      <h4>Task Status</h4>
+      <table class="dash-table">
+        <thead>
+          <tr>
+            <th>Status</th>
+            <th>Count</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>To Do</td><td>12</td></tr>
+          <tr><td>In Progress</td><td>8</td></tr>
+          <tr><td>Done</td><td>28</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Recent Activity -->
+    <section class="dash-section">
+      <h4>Recent Activity</h4>
+      <ul class="dash-activity">
+        <li><i class="fa fa-pen"></i> Project Alpha: Design Review <span>10:00 AM</span></li>
+        <li><i class="fa fa-code"></i> Project Beta: Development Phase <span>2:00 PM</span></li>
+        <li><i class="fa fa-users"></i> Project Gamma: Client Meeting <span>4:00 PM</span></li>
+      </ul>
+    </section>
+
+    <!-- Project Approval -->
+  <!-- Project Approval -->
+<section class="pa-section">
+
+  <h4 class="pa-title">Project Approval</h4>
+
+  <div class="pa-grid">
+
+    <!-- Card -->
+    <div class="pa-card">
+      <div class="pa-header">
+        <div class="pa-avatar">A</div>
+        <div>
+          <strong>E-Commerce Website</strong>
+          <p>
+            Submitted By Akash on Dec 12 · Full e-commerce solution with payment
+            integrations
+          </p>
+        </div>
+      </div>
+
+      <div class="pa-meta">
+        👥 5 Members
+      </div>
+
+      <div class="pa-actions">
+        <button class="pa-approve">Approve</button>
+        <button class="pa-reject">Reject</button>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="pa-card">
+      <div class="pa-header">
+        <div class="pa-avatar">A</div>
+        <div>
+          <strong>E-Commerce Website</strong>
+          <p>
+            Submitted By Akash on Dec 12 · Full e-commerce solution with payment
+            integrations
+          </p>
+        </div>
+      </div>
+
+      <div class="pa-meta">
+        👥 5 Members
+      </div>
+
+      <div class="pa-actions">
+        <button class="pa-approve">Approve</button>
+        <button class="pa-reject">Reject</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Admin Access -->
+<section class="admin-section">
+
+  <div class="admin-box">
+    <h4>Admin Access</h4>
+    <p>
+      You have full administrative privilege. Manage users, projects and system
+      settings.
+    </p>
+
+    <button class="admin-btn">Manage User</button>
+  </div>
+
+</section>
+
+  </main>
+
+</div>
+
+
+
+
+
+<footer class="exact-footer">
+
+  <!-- Top row -->
+  <div class="exact-footer-row">
+    <div class="exact-brand">
+      <i class="fa-solid fa-flag exact-logo"></i>
+      <span class="exact-name">TaskMaster</span>
+    </div>
+
+    <nav class="exact-nav">
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Solutions</a>
+      <a href="#">Resources</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Social icons (CENTERED) -->
+  <div class="exact-social">
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+  </div>
+
+  <!-- Copyright -->
+  <p class="exact-copy">
+    ©2024 TaskMaster. All rights reserved.
+  </p>
+
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TaskMaster Co</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+ <div class="tm-logo">
+  <svg class="tm-icon" width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M3 2H11V5H6V12H3V2Z" fill="#000000"/>
+  </svg>
+  <span class="tm-text">TaskMaster Co</span>
+</div>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="feature.html">Features</a>
+    <a href="solution.html">Solutions</a>
+    <a href="resource.html">Resources</a>
+    <a href="price.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+<div class="nav-actions nav-tools">
+
+  <!-- Search -->
+  <div class="nav-search">
+    <i class="fa fa-search"></i>
+    <input type="text" placeholder="Search">
+  </div>
+
+  <!-- Notification -->
+  <button class="nav-icon">
+    <i class="fa-regular fa-bell"></i>
+  </button>
+
+  <!-- Profile -->
+  <img src="images/Depth 7, Frame 0.jpg" alt="Profile" class="nav-avatar">
+
+</div>
+
+</header>
+
+
+<div class="dash-layout">
+
+  <!-- Sidebar -->
+  <aside class="dash-sidebar">
+    <div class="dash-brand">
+      <div class="dash-avatar">P</div>
+      <span>ProjectFlow</span>
+    </div>
+
+    <nav class="dash-menu">
+      <a class="dash-link " href="dashboard.html"><i class="fa fa-home"></i> Dashboard</a>
+      <a class="dash-link"  href="project.html"><i class="fa fa-folder"></i> Projects</a>
+      <a class="dash-link" href="task.html"><i class="fa fa-list-check"></i> Tasks</a>
+      <a class="dash-link" href="team.html"><i class="fa fa-users"></i> Team</a>
+      <a class="dash-link  active" href="report.html"><i class="fa fa-chart-line"></i> Reports</a>
+      <a class="dash-link" href="setting.html"><i class="fa fa-gear"></i> Settings</a>
+    </nav>
+
+    <div class="proj-footer-links">
+      <a href="#"><i class="fa fa-circle-question"></i> Help and Docs</a>
+      <a href="#"><i class="fa fa-comment"></i> Feedback</a>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="rep-main">
+
+    <!-- Header -->
+    <div class="rep-header">
+      <h2>Reports</h2>
+      <p>Analyze project performance and team productivity</p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="rep-tabs">
+      <button class="rep-tab active">Project Progress</button>
+      <button class="rep-tab">Task Completion</button>
+      <button class="rep-tab">Team Workload</button>
+      <button class="rep-tab">Time Tracking</button>
+    </div>
+
+    <!-- Progress Card -->
+    <div class="rep-card">
+
+      <div class="rep-progress">
+        <h4>Project Progress</h4>
+        <div class="rep-percentage">75%</div>
+        <div class="rep-change">Last Quarter <span>+10%</span></div>
+
+        <div class="rep-bars">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="rep-labels">
+          <span>Project A</span>
+          <span>Project B</span>
+          <span>Project C</span>
+          <span>Project D</span>
+          <span>Project E</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Filters -->
+    <div class="rep-filters">
+      <h4>Filters</h4>
+
+      <label>Date Range</label>
+      <input type="text" placeholder="Select range">
+
+      <label>Project</label>
+      <input type="text" placeholder="Select project">
+
+      <label>Team Member</label>
+      <input type="text" placeholder="Select member">
+    </div>
+
+    <!-- Actions -->
+    <div class="rep-actions">
+      <button class="rep-export">Export</button>
+      <button class="rep-print">Print</button>
+    </div>
+
+  </main>
+
+</div>
+<footer class="exact-footer">
+
+  <!-- Top row -->
+  <div class="exact-footer-row">
+    <div class="exact-brand">
+      <i class="fa-solid fa-flag exact-logo"></i>
+      <span class="exact-name">TaskMaster</span>
+    </div>
+
+    <nav class="exact-nav">
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Solutions</a>
+      <a href="#">Resources</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Social icons (CENTERED) -->
+  <div class="exact-social">
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+  </div>
+
+  <!-- Copyright -->
+  <p class="exact-copy">
+    ©2024 TaskMaster. All rights reserved.
+  </p>
+
+</footer>
+
+
+</body>
+</html>

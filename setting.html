@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TaskMaster Co</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+ <div class="tm-logo">
+  <svg class="tm-icon" width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M3 2H11V5H6V12H3V2Z" fill="#000000"/>
+  </svg>
+  <span class="tm-text">TaskMaster Co</span>
+</div>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="feature.html">Features</a>
+    <a href="solution.html">Solutions</a>
+    <a href="resource.html">Resources</a>
+    <a href="price.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+<div class="nav-actions nav-tools">
+
+  <!-- Search -->
+  <div class="nav-search">
+    <i class="fa fa-search"></i>
+    <input type="text" placeholder="Search">
+  </div>
+
+  <!-- Notification -->
+  <button class="nav-icon">
+    <i class="fa-regular fa-bell"></i>
+  </button>
+
+  <!-- Profile -->
+  <img src="images/Depth 7, Frame 0.jpg" alt="Profile" class="nav-avatar">
+
+</div>
+
+</header>
+
+
+<div class="dash-layout">
+
+  <!-- Sidebar -->
+  <aside class="dash-sidebar">
+    <div class="dash-brand">
+      <div class="dash-avatar">P</div>
+      <span>ProjectFlow</span>
+    </div>
+
+    <nav class="dash-menu">
+      <a class="dash-link " href="dashboard.html"><i class="fa fa-home"></i> Dashboard</a>
+      <a class="dash-link"  href="project.html"><i class="fa fa-folder"></i> Projects</a>
+      <a class="dash-link" href="task.html"><i class="fa fa-list-check"></i> Tasks</a>
+      <a class="dash-link" href="team.html"><i class="fa fa-users"></i> Team</a>
+      <a class="dash-link  " href="report.html"><i class="fa fa-chart-line"></i> Reports</a>
+      <a class="dash-link active" href="setting.html"><i class="fa fa-gear"></i> Settings</a>
+    </nav>
+
+    <div class="proj-footer-links">
+      <a href="#"><i class="fa fa-circle-question"></i> Help and Docs</a>
+      <a href="#"><i class="fa fa-comment"></i> Feedback</a>
+    </div>
+  </aside>
+
+   <main class="set-main">
+
+    <!-- Header -->
+    <div class="set-header">
+      <h2>Settings</h2>
+      <p>Manage your account and application settings</p>
+    </div>
+
+    <!-- Profile -->
+    <section class="set-section">
+      <h4>Profile</h4>
+
+      <div class="set-form">
+        <label>Name</label>
+        <input type="text" placeholder="Your name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Your email">
+
+        <label>Password</label>
+        <input type="password" placeholder="********">
+
+        <button class="set-btn">Update Profile</button>
+      </div>
+    </section>
+
+    <!-- Notifications -->
+    <section class="set-section">
+      <h4>Notifications</h4>
+
+      <div class="set-toggle">
+        <div>
+          <strong>Email Notifications</strong>
+          <p>Receive email notifications for project updates and task assignments</p>
+        </div>
+        <input type="checkbox">
+      </div>
+
+      <div class="set-toggle">
+        <div>
+          <strong>In-App Notifications</strong>
+          <p>Get in-app notifications for real-time updates and alerts</p>
+        </div>
+        <input type="checkbox">
+      </div>
+    </section>
+
+    <!-- Integrations -->
+    <section class="set-section">
+      <h4>Integrations</h4>
+
+      <div class="set-row">
+        <div>
+          <strong>Connect to Other Apps</strong>
+          <p>Connect with your favorite tools to streamline your workflow</p>
+        </div>
+        <button class="set-outline">Connect</button>
+      </div>
+    </section>
+
+    <!-- Billing -->
+    <section class="set-section">
+      <h4>Billing</h4>
+
+      <div class="set-row">
+        <div>
+          <strong>Manage Subscription</strong>
+          <p>View your current plan and billing details</p>
+        </div>
+        <button class="set-outline">View</button>
+      </div>
+    </section>
+
+    <!-- General -->
+    <section class="set-section">
+      <h4>General</h4>
+
+      <label>Language</label>
+      <select class="set-select">
+        <option>English</option>
+        <option>Spanish</option>
+        <option>French</option>
+      </select>
+    </section>
+
+    <button class="set-save">Save Changes</button>
+
+  </main>
+
+</div>
+  <footer class="exact-footer">
+
+  <!-- Top row -->
+  <div class="exact-footer-row">
+    <div class="exact-brand">
+      <i class="fa-solid fa-flag exact-logo"></i>
+      <span class="exact-name">TaskMaster</span>
+    </div>
+
+    <nav class="exact-nav">
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Solutions</a>
+      <a href="#">Resources</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Social icons (CENTERED) -->
+  <div class="exact-social">
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+  </div>
+
+  <!-- Copyright -->
+  <p class="exact-copy">
+    ©2024 TaskMaster. All rights reserved.
+  </p>
+
+</footer>
+
+
+</body>
+</html>
+

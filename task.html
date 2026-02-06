@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TaskMaster Co</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+ <div class="tm-logo">
+  <svg class="tm-icon" width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M3 2H11V5H6V12H3V2Z" fill="#000000"/>
+  </svg>
+  <span class="tm-text">TaskMaster Co</span>
+</div>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="feature.html">Features</a>
+    <a href="solution.html">Solutions</a>
+    <a href="resource.html">Resources</a>
+    <a href="price.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+<div class="nav-actions nav-tools">
+
+  <!-- Search -->
+  <div class="nav-search">
+    <i class="fa fa-search"></i>
+    <input type="text" placeholder="Search">
+  </div>
+
+  <!-- Notification -->
+  <button class="nav-icon">
+    <i class="fa-regular fa-bell"></i>
+  </button>
+
+  <!-- Profile -->
+  <img src="images/Depth 7, Frame 0.jpg" alt="Profile" class="nav-avatar">
+
+</div>
+
+</header>
+
+
+<div class="dash-layout">
+
+  <!-- Sidebar -->
+  <aside class="dash-sidebar">
+    <div class="dash-brand">
+      <div class="dash-avatar">P</div>
+      <span>ProjectFlow</span>
+    </div>
+
+    <nav class="dash-menu">
+      <a class="dash-link " href="dashboard.html"><i class="fa fa-home"></i> Dashboard</a>
+      <a class="dash-link "  href="project.html"><i class="fa fa-folder"></i> Projects</a>
+      <a class="dash-link active" href="task.html"><i class="fa fa-list-check"></i> Tasks</a>
+      <a class="dash-link" href="team.html"><i class="fa fa-users"></i> Team</a>
+      <a class="dash-link" href="report.html"><i class="fa fa-chart-line"></i> Reports</a>
+      <a class="dash-link" href="setting.html"><i class="fa fa-gear"></i> Settings</a>
+    </nav>
+
+    <div class="proj-footer-links">
+      <a href="#"><i class="fa fa-circle-question"></i> Help and Docs</a>
+      <a href="#"><i class="fa fa-comment"></i> Feedback</a>
+    </div>
+  </aside>
+
+ <main class="task-main">
+
+    <!-- Header -->
+    <div class="task-header">
+      <h2>Tasks</h2>
+      <button class="task-btn">Add New Task</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="task-filters">
+      <select class="task-select">
+        <option>Project</option>
+      </select>
+
+      <select class="task-select">
+        <option>Assignee</option>
+      </select>
+
+      <select class="task-select">
+        <option>Due Date</option>
+      </select>
+
+      <select class="task-select">
+        <option>Status</option>
+      </select>
+    </div>
+
+    <!-- Table -->
+    <div class="task-table-box">
+      <table class="task-table">
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Assignee</th>
+            <th>Due Date</th>
+            <th>Priority</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Design landing page</td>
+            <td>Sophia Clark</td>
+            <td>2024-03-15</td>
+            <td class="prio high">High</td>
+            <td class="stat progress">In Progress</td>
+          </tr>
+
+          <tr>
+            <td>Develop user authentication</td>
+            <td>Ethan Bennett</td>
+            <td>2024-03-20</td>
+            <td class="prio high">High</td>
+            <td class="stat todo">To Do</td>
+          </tr>
+
+          <tr>
+            <td>Write documentation</td>
+            <td>Olivia Harper</td>
+            <td>2024-03-25</td>
+            <td class="prio medium">Medium</td>
+            <td class="stat done">Completed</td>
+          </tr>
+
+          <tr>
+            <td>Test application</td>
+            <td>Liam Carter</td>
+            <td>2024-03-30</td>
+            <td class="prio medium">Medium</td>
+            <td class="stat progress">In Progress</td>
+          </tr>
+
+          <tr>
+            <td>Deploy to production</td>
+            <td>Ava Mitchell</td>
+            <td>2024-04-05</td>
+            <td class="prio low">Low</td>
+            <td class="stat todo">To Do</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+  </div>
+  <footer class="exact-footer">
+
+  <!-- Top row -->
+  <div class="exact-footer-row">
+    <div class="exact-brand">
+      <i class="fa-solid fa-flag exact-logo"></i>
+      <span class="exact-name">TaskMaster</span>
+    </div>
+
+    <nav class="exact-nav">
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Solutions</a>
+      <a href="#">Resources</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Social icons (CENTERED) -->
+  <div class="exact-social">
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+  </div>
+
+  <!-- Copyright -->
+  <p class="exact-copy">
+    ©2024 TaskMaster. All rights reserved.
+  </p>
+
+</footer>
+
+
+</body>
+</html>
